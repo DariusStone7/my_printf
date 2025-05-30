@@ -165,7 +165,7 @@ int my_printf(char * format, ...){
 }
 
 
-int main(){
+/* int main(){
     int b = printf("%d!\n", -27);
     int a = my_printf("%d!\n", -27);
     my_printf("a:%d, b:%d\n", a, b);
@@ -181,4 +181,4 @@ int main(){
     my_printf("%p\n", (void*)&a);
 
     return 0;
-}
+} */

@@ -10,11 +10,13 @@ and function the next charactar i get the next params using va_arg and format an
 I use variadic function like va_list, va_start, va_arg and va_end to get the unk parameters that pass after the first parameter
 
 ## Installation
-use gcc compiler gcc -o my_printf my_printf.c
-or make
+TODO - How to install your project? npm install? make? make re?
 
 ## Usage
-./my_printf
+TODO - How does it work?
+```
+./my_project argument1 argument2
+```
 
 ### The Core Team
 
